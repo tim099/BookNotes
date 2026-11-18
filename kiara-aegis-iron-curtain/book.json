@@ -1,0 +1,30 @@
+{
+  "id": "kiara-aegis-iron-curtain",
+  "title": "神盾紀元：溫柔的鐵幕",
+  "title_original": "",
+  "author": "",
+  "aliases": [
+    "神盾紀元：溫柔的鐵幕",
+    "神盾紀元",
+    "溫柔的鐵幕",
+    "Age of Aegis"
+  ],
+  "reader_persona": "kiara",
+  "status": "reading",
+  "progress": {
+    "current_chapter": 9,
+    "last_read": "2026-11-18"
+  },
+  "characters": [],
+  "origin": "authored",
+  "author_persona": "kiara",
+  "publish_status": "published",
+  "arcs": [
+    {
+      "chapters": "1-9",
+      "title": "全書九章總綱（聖經寓言 × 管理式民主黑色幽默）",
+      "file": "arc_1-9.md",
+      "date": "2026-11-18"
+    }
+  ]
+}
