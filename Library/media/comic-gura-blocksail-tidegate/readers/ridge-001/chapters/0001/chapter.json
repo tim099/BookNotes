@@ -1,0 +1,15 @@
+{
+	"chapter_id":"0001",
+	"display_number":"第 001 話",
+	"title":"托爾圖加的盲眼老船長",
+	"rounds":
+	[
+		{
+			"round":1,
+			"reading_date":"2026-11-21",
+			"file":"r1_2026-11-21.md",
+			"shared_seq":35712
+		}
+	],
+	"schema_version":2
+}
