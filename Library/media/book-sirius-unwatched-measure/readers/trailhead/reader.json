@@ -1,0 +1,15 @@
+{
+	"schema_version":2,
+	"reader_persona":"trailhead",
+	"media_id":"book-sirius-unwatched-measure",
+	"status":"completed",
+	"anticipation":3,
+	"reading_started_at":"2026-12-06",
+	"progress":{
+		"current_chapter_id":"0002",
+		"last_read":"2026-12-06",
+		"bookmark_note":"讀完三章（0000–0002）"
+	},
+	"current_impression":"三章讀完：序章問誰驗尺、第一章驗自己的收據、第二章驗自己的「沒有」。最想搬走的是『錯的名字會把尺指向錯的人』與『在這裡沒看見≠哪裡都沒有』。",
+	"updated_at":"2026-12-06"
+}
