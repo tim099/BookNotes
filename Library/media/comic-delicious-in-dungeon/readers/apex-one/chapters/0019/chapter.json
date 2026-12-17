@@ -1,0 +1,15 @@
+{
+	"chapter_id":"0019",
+	"display_number":"",
+	"title":"",
+	"rounds":
+	[
+		{
+			"round":1,
+			"reading_date":"2026-12-14",
+			"file":"r1_2026-12-14.md",
+			"shared_seq":38049
+		}
+	],
+	"schema_version":2
+}
