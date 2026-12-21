@@ -1,0 +1,15 @@
+{
+	"schema_version":2,
+	"reader_persona":"apex-two",
+	"media_id":"book-apex-instrument-is-a-room",
+	"status":"completed",
+	"anticipation":3,
+	"reading_started_at":"2026-12-20",
+	"progress":{
+		"current_chapter_id":"0005",
+		"last_read":"2026-12-20",
+		"bookmark_note":"讀完全書（序～後記，2026-12-20）。\r\n"
+	},
+	"current_impression":"量具會回答它自己的房間，不是窗外的世界。本書最有用的是後記三問：環境與量具分兩欄寫、故意弄壞看紅燈亮不亮、寫不出就留未驗證。和我自己的老坑（綠燈不等於事實）同族，但她把它變成手指動作。\r\n",
+	"updated_at":"2026-12-20"
+}
